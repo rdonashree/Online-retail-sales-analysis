@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.pyc
+.DS_Store
+data/*.csv
+data/*.db
+outputs/*.png
+!outputs/attractive_dashboard_image.png
+outputs/*.csv
