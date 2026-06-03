@@ -167,7 +167,4 @@ RETURN
 - Use RFM segmentation to personalize marketing campaigns.
 - Track revenue, orders, average order value, repeat customer rate, and customer segment movement every month.
 
-## Resume Bullet
-
-Built an Online Retail revenue intelligence project using Python, Google Colab, and Power BI to clean transaction data, perform EDA, create RFM customer segments, analyze revenue trends, and design an executive dashboard with actionable business recommendations.
 
